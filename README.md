@@ -69,7 +69,7 @@ Designed in KiCad 10.0.6. Schematic file: `yecnodF435 20x20.kicad_sch` (A3, date
 
 ## Pin Notes
 
-- Some UART pads are marked **NO 4V5** in the schematic (UART1 and UART2 pads). Do not feed 4V5 into them.
+- Some UART pads are marked **NO 4V5** in the schematic (UART1 and UART2 pads). Do not use 4V5 peripherals with them.
 - SPI buses: gyro, flash and OSD each have their own chip select line and test points.
 - Check target definitions (pin mapping for gyro, flash, OSD, baro, SBUS inverter, motors) before flashing.
 
