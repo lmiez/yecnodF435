@@ -2,7 +2,7 @@
 
 ## Description
 
-Open-source 20x20 flight controller built around the Artery AT32F435RGT7, designed for use with Betaflight. This is the follow-up to the [yecnodF405](https://github.com/), moving to a smaller form factor and a faster MCU, with a new gyro and a more compact power section.
+Open-source 20x20 flight controller built around the Artery AT32F435RGT7, designed for use with Betaflight. This is the follow-up to the [yecnodF405](https://github.com/lmiez/yecnodF405), moving to a faster MCU, with a new gyro and a better power section.
 
 Designed in KiCad 10.0.6. Schematic file: `yecnodF435 20x20.kicad_sch` (A3, dated 2026-11-07, rev 1).
 
