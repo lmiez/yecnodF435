@@ -24,7 +24,7 @@ The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. 
 * Power and flight controller status LEDs, plus a buzzer output
 * USB-C, boot and reset buttons, and SWD test points
 
-**KiCad schematic** — `yecnodF435.kicad\\\_sch`
+**KiCad schematic** — [![View Schematic](https://img.shields.io/badge/View%20Schematic-KiCanvas-7b4fd6?style=for-the-badge&logo=kicad&logoColor=white)](https://kicanvas.org/?github=https://github.com/lmiez/yecnodF435/blob/main/KiCAD/yecnodF435.kicad_sch)
 
 ## Cost and BOM
 
