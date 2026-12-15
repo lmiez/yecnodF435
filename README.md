@@ -1,5 +1,5 @@
 # yecnodF435
-![Version](https://img.shields.io/badge/version-v1.0-green)
+![Version](https://img.shields.io/badge/version-v2.0-green)
 ![MCU](https://img.shields.io/badge/MCU-AT32F435-blue)
 ![Betaflight](https://img.shields.io/badge/Betaflight-2026.12.2-orange)
 ![Gyro](https://img.shields.io/badge/IMU-LSM6DSK320X-purple)
