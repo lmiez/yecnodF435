@@ -3,7 +3,7 @@
 ![MCU](https://img.shields.io/badge/MCU-AT32F435-blue)
 ![Betaflight](https://img.shields.io/badge/Betaflight-2026.12.2-orange)
 ![Gyro](https://img.shields.io/badge/IMU-LSM6DSK320X-purple)
-![Format](https://img.shields.io/badge/format-20x20-lightgrey)
+![Format](https://img.shields.io/badge/format-30.5x30.5-lightgrey)
 ![Designed in](https://img.shields.io/badge/designed%20in-KiCad-blue)
 ![License](https://img.shields.io/badge/license-GPLv3-red)
 
