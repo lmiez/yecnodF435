@@ -1,11 +1,15 @@
 # yecnodF435
-![Version](https://img.shields.io/badge/version-v1.2-green)
+![Version](https://img.shields.io/badge/version-v1.0-green)
 ![MCU](https://img.shields.io/badge/MCU-AT32F435-blue)
 ![Betaflight](https://img.shields.io/badge/Betaflight-2026.12.2-orange)
 ![Gyro](https://img.shields.io/badge/IMU-LSM6DSK320X-purple)
 ![Format](https://img.shields.io/badge/format-30.5x30.5-lightgrey)
 ![Designed in](https://img.shields.io/badge/designed%20in-KiCad-blue)
 ![License](https://img.shields.io/badge/license-GPLv3-red)
+![Baro](https://img.shields.io/badge/baro-DPS310%20%7C%20SPA06-teal)
+![Flash](https://img.shields.io/badge/blackbox-W25Q128-yellow)
+![OSD](https://img.shields.io/badge/OSD-MAX7456-informational)
+![Status](https://img.shields.io/badge/status-prototype-yellow)
 
 The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. It has separate connections for analog and digital video transmitters. For analog setups, the onboard AT7456E overlays flight data on the camera feed.
 
