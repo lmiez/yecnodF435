@@ -1,11 +1,7 @@
 # yecnodF435
 
 The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. It has separate connections for analog and digital video transmitters. For analog setups, the onboard AT7456E overlays flight data on the camera feed.
-!\[License](https://img.shields.io/badge/license-GPLv3-blue)
 
-!\[MCU](https://img.shields.io/badge/MCU-AT32F435-green)
-
-!\[Betaflight](https://img.shields.io/badge/Betaflight-2026.12-orange)
 
 ## Features
 
@@ -31,7 +27,7 @@ The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. 
 
 ## Build notes
 
-* PCB revision and mounting pattern — TBD
+* PCB revision and mounting pattern — ![Version](https://img.shields.io/badge/version-v1.0-green)
 * Betaflight target and tested version — TBD
 * First power-up and flight test results — TBD
 
