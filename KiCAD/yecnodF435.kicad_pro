@@ -64,7 +64,7 @@
           "min_island_area": 0.0013161349,
           "min_thickness": 0.2,
           "pad_connection": 2,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.2
         }
@@ -95,26 +95,6 @@
         ],
         [
           "silk_edge_clearance|205070000|71500000|6fffcd87-96f7-4190-b16f-c5e0e40fb146|667570ee-1f0a-4167-8dbe-5b4054a41581",
-          ""
-        ],
-        [
-          "track_not_centered_on_via|211209123|85210000|1e86e07a-c21d-4e94-801d-a366dad84aa6|7f561944-859e-4d3d-b76b-e68bca6f807b",
-          ""
-        ],
-        [
-          "track_not_centered_on_via|211209123|85210000|e6db00af-211d-4027-9c57-f8cd44561db7|7f561944-859e-4d3d-b76b-e68bca6f807b",
-          ""
-        ],
-        [
-          "track_not_centered_on_via|211359123|85360000|06151edb-f408-4e1e-a17d-bc6f72781ab3|7f561944-859e-4d3d-b76b-e68bca6f807b",
-          ""
-        ],
-        [
-          "track_not_centered_on_via|211359123|85360000|c200cd40-8a2d-4728-a0fb-f11e21e4fe53|7f561944-859e-4d3d-b76b-e68bca6f807b",
-          ""
-        ],
-        [
-          "track_not_centered_on_via|211359123|85360000|e72653e9-a325-4d24-bab9-f51b60926eba|7f561944-859e-4d3d-b76b-e68bca6f807b",
           ""
         ]
       ],
@@ -174,7 +154,7 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
-        "track_not_centered_on_via": "error",
+        "track_not_centered_on_via": "ignore",
         "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
@@ -542,7 +522,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "yecnodF435.kicad_pro",
+    "filename": "yecnodF435 20x20.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -585,7 +565,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../GBR/",
+      "plot": "../../../yecnodF435-main/yecnodF435-main/Fabrication/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -717,8 +697,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "yecnodF435.kicad_sch",
-        "name": "yecnodF435",
+        "filename": "yecnodF435 20x20.kicad_sch",
+        "name": "Root",
         "uuid": "7a840e49-374c-44d7-baef-792d1a66d303"
       }
     ],
