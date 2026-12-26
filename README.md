@@ -34,11 +34,12 @@ The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. 
 
 ## Cost and BOM
 
-|Item|Supplier|Qty|Total (USD)|Link|
-|-|-|-:|-:|
-|Bare PCBs + Stencils|JLCPCB|5 + 2 Stencils|8.19|[Site](https://jlcpcb.com/)
-|ICs and passive components|LCSC|32|$76.05|[CSV](https://github.com/lmiez/yecnodF435/blob/main/BOMs/LCSC%20BOM.csv) [Site](https://www.lcsc.com/)|
-|Shipping and taxes|LCSC/JLCPCB|2|58.14|
+| Item | Supplier | Qty | Total (USD) | Link |
+|---|---|---:|---:|---|
+| Bare PCBs + Stencils | JLCPCB | 5 + 2 stencils | $8.19 | [Site](https://jlcpcb.com/) |
+| ICs and passive components | LCSC | 32 | $76.05 | [CSV](https://github.com/lmiez/yecnodF435/blob/main/BOMs/LCSC%20BOM.csv) [Site](https://www.lcsc.com/) |
+| Shipping and taxes | LCSC/JLCPCB | 2 | $58.14 | |
+| **Total** | | | **$142.38** | |
 
 **Cost per assembled board (no shipping/tax)** — 16.848 USD (72.5% less than my first FC!!!!!)
 
