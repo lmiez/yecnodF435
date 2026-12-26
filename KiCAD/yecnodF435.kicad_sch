@@ -29112,7 +29112,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e458c0c-86ee-4238-b7c3-29f19369c305")
-		(property "Reference" "U10"
+		(property "Reference" "J2"
 			(at 302.26 228.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29227,7 +29227,7 @@
 		(instances
 			(project "yecnodF435 20x20"
 				(path "/7a840e49-374c-44d7-baef-792d1a66d303"
-					(reference "U10")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -33677,7 +33677,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d36aef03-46e8-4f08-af23-f990eaf0bc44")
-		(property "Reference" "U11"
+		(property "Reference" "X2"
 			(at 87.63 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33778,7 +33778,7 @@
 		(instances
 			(project "yecnodF435 20x20"
 				(path "/7a840e49-374c-44d7-baef-792d1a66d303"
-					(reference "U11")
+					(reference "X2")
 					(unit 1)
 				)
 			)

@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.0,
           "min_island_area": 0.0013161349,
           "min_thickness": 0.2,
           "pad_connection": 2,
@@ -95,6 +95,10 @@
         ],
         [
           "silk_edge_clearance|205070000|71500000|6fffcd87-96f7-4190-b16f-c5e0e40fb146|667570ee-1f0a-4167-8dbe-5b4054a41581",
+          ""
+        ],
+        [
+          "silk_overlap|197350000|82750000|8d38b25e-faab-4aef-bf41-b8a088ea17ba|c5e37ce6-d3e3-45e2-9002-2d658e925eea",
           ""
         ]
       ],
@@ -565,7 +569,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../../../yecnodF435-main/yecnodF435-main/Fabrication/",
+      "plot": "../../../../yecnodF435/Fabrication/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
