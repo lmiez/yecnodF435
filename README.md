@@ -60,3 +60,16 @@ TBD
 
 TBD
 
+## Why I made it
+
+<!-- Write 3-4 sentences in your own words: what your first FC cost or got wrong, what you wanted to change, what you learned. -->
+
+## How to use it
+
+> This is an untested prototype. Do bench tests with the propellers off.
+
+1. **Mount** it in a frame with a 30.5 x 30.5 mm pattern, using soft grommets to reduce vibration.
+2. **Connect** your 4-in-1 ESC, receiver, video transmitter and, if you use them, camera and GPS.
+3. **Build the firmware:** copy `Firmware/config.h` to `src/config/configs/yecnodF435/` in the Betaflight source, then run `make CONFIG=yecnodF435`.
+4. **Flash it:** hold the boot button while plugging in USB, then load the `.hex` from `obj/` in Betaflight Configurator.
+5. **Configure** the ports, receiver and motors in Configurator, and check the gyro direction before the first flight.
