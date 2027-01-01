@@ -54,8 +54,7 @@ The yecnodF435 is a quadcopter flight controller built around the AT32F435RGT7. 
 
 ## Renders
 
-<img width="2140" height="2140" alt="pcb_cropped_squircle" src="<img width="2140" height="2140" alt="img cropped" src="https://github.com/user-attachments/assets/80ff7cdb-7c9c-462f-a3be-43f0942d6fd4" />
-" />
+<img width="2140" height="2140" alt="pcb_cropped_squircle" src="https://github.com/user-attachments/assets/80ff7cdb-7c9c-462f-a3be-43f0942d6fd4" />
 
 ## Build photos
 
